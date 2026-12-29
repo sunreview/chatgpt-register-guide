@@ -224,9 +224,12 @@ ChatGPT 默认用邮箱验证码登录，**谁拿到你的邮箱验证码，谁�
 - ❌ **不要买来路不明的「成品号」「共享号」**：随时可能被原主人找回或被封，聊天记录也不安全。
 - ✅ **自己注册、自己用**，是最安全、最省心的方式。
 
+
+> 💡 **常见补充**：ChatGPT 注册与日常登录**不需要海外手机号**（中国大陆 +86 号码不支持，直接用 QQ / Gmail 邮箱或 Google 账号登录最稳）；最后一步 **「How old are you?」年龄验证**请如实填写 18 岁以上成年年龄，避免误填未成年触发额外审核。
+
 ## ⚡ 想升级 ChatGPT Plus？
 
-注册好免费账号之后，如果想升级 Plus，本站（OKSub）支持**微信或 USDT 付款，充值到你自己刚注册的这个账号**：
+注册好免费账号之后，如果想升级 Plus，本站（OKSub）支持 **支付宝 / 微信支付（0% 手续费，可开企业发票）**，免密码充值到你自己刚注册的这个账号：
 
 1. 确认账号当前是**免费版（Free）**。
 2. 在本站选择 [ChatGPT Plus](https://oksub.net/products/chatgpt-plus) 下单付款。
@@ -274,7 +277,7 @@ ChatGPT 默认用邮箱验证码登录，**谁拿到你的邮箱验证码，谁�
 
 ## 📌 想在国内开通 ChatGPT Plus？
 
-不需要国际信用卡，微信 / USDT 付款，自助充值到自己的账号，通常几分钟到账，全程不需要账号密码。
+不需要国际信用卡，支付宝 / 微信付款，免密码自助充值到自己的账号，通常几分钟到账，全程不需要账号密码。
 
 - 👉 图文 + 视频教程：[ChatGPT Plus 充值保姆级教程](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide)
 - 👉 直接下单：[oksub.net](https://oksub.net/)
@@ -284,3 +287,29 @@ ChatGPT 默认用邮箱验证码登录，**谁拿到你的邮箱验证码，谁�
 ---
 
 本文首发于 [OKSub](https://oksub.net)，原文地址：https://oksub.net/blog/chatgpt-register-guide
+
+<!-- OKSUB-ECOSYSTEM:START -->
+---
+
+## 📚 OKSub AI 订阅与实战开源教程矩阵（全系列互链）
+
+覆盖 **Gemini / Antigravity（反重力）**、**ChatGPT（Plus / Pro / Codex）** 与 **Claude / Claude Code（免 KYC & 防封）** 全套实战教程，支持 **支付宝 / 微信支付（0% 手续费，可开企业电子普通发票）**：
+
+| 生态 | 专题教程 | 开源仓库 | 核心亮点 |
+| :--- | :--- | :--- | :--- |
+| Gemini | 🪐 **Gemini 充值 & Antigravity（反重力）指南** | [google-antigravity-guide](https://github.com/sunreview/google-antigravity-guide) | 美区谷歌账号（¥12 自动发货）+ 手机自拍一次过反重力验证 + Google AI Pro / Ultra 免密码开通 |
+| ChatGPT | 💬 **ChatGPT Plus / Pro 充值总指南** | [ChatGPT-Plus-Recharge-Guide](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide) | ChatGPT Plus（¥139）/ Pro 100（卡付 ¥689 · iOS 可覆盖 ¥710）/ Pro 200 国内免密码开通 |
+| ChatGPT | 📖 **ChatGPT Plus 实拍图文教程** | [oksub-chatgpt-plus-recharge-guide](https://github.com/sunreview/oksub-chatgpt-plus-recharge-guide) | 支付宝 / 微信 0% 手续费，session 免密码自助充值全步骤 + 安全性解答 |
+| ChatGPT | 🆕 **ChatGPT 官网免费注册教程** | `chatgpt-register-guide` 📍 当前仓库 | 免海外手机号，QQ / Gmail 邮箱 2 分钟注册 + 年龄验证与两步验证设置 |
+| ChatGPT | 🧠 **GPT-6 Astra 使用与选型指南** | [gpt-6-astra-guide](https://github.com/sunreview/gpt-6-astra-guide) | GPT-6.2 Astra 与 Sol 区别、推理强度设置与 Plus / Pro 额度对比 |
+| ChatGPT | 🎨 **ChatGPT 生图教程与提示词大全** | [chatgpt-image-guide](https://github.com/sunreview/chatgpt-image-guide) | GPT Image 实测效果、透明背景贴纸与高颜值提示词模板 |
+| ChatGPT | 📚 **ChatGPT 中文教程合集索引** | [oksub-chatgpt-guides](https://github.com/sunreview/oksub-chatgpt-guides) | 一站直达 ChatGPT 注册、Plus/Pro 充值、GPT-6 Astra 与生图全套教程 |
+| Claude | 🤖 **Claude Pro / Max / Claude Code 成品号** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) | 美区免 KYC 实名独享成品号（实体卡渠道），支持微信/支付宝与 Claude Code |
+| Claude | 🚀 **Claude Code 美国独立 VPS 防封实战** | [anti-ban-claude-code-vps-guide](https://github.com/sunreview/anti-ban-claude-code-vps-guide) | 固定原生 IP + Mac Remote-SSH 零延迟开发 + 文件实时同步终极方案 |
+| Claude | 🛡️ **Claude 防封号经验与避坑总纲** | [anti-claude](https://github.com/sunreview/anti-claude) | Claude 风控触发机制、纯净网络习惯与账号保活经验总结 |
+| Claude | 🔌 **固定出口 + Mac CLIProxyAPI 接入** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | 服务器固定出口授权 Claude Pro，Mac 本地终端无缝调用 Claude Code |
+| Claude | 🌐 **自建纯净代理防封全流程** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge + DNS 防泄露指南 |
+| Claude | 📱 **iPhone 美区 App Store 订阅指南** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的美区 Apple ID + 礼品卡内购订阅 ChatGPT / Claude 实操 |
+
+👉 **一站直达入口**：[ChatGPT 代充（¥139起）](https://oksub.net/) · [Gemini Pro / Ultra & 美区谷歌号（¥12起）](https://oksub.net/gemini) · [Claude Pro / Max 免 KYC 成品号](https://oksub.net/claude) · 客服微信 `gracereview716` / Telegram [@aispace_kefu](https://t.me/aispace_kefu)
+<!-- OKSUB-ECOSYSTEM:END -->
